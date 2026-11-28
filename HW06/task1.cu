@@ -15,7 +15,7 @@ int main(int argc, char** argv) {
 
     std::random_device rd;
     std::mt19937 gen(rd());
-    // rng float values from -10.0 to 10.
+    // rng float values from -1.0 to 1.0
     std::uniform_real_distribution<float> dist(-1.0f, 1.0f);
 
     // initialize host arrays
